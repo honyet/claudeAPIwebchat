@@ -71,7 +71,7 @@ if not api_key:
 try:
     client = Anthropic(
         api_key=api_key,
-        base_url="https://jeniya.cn"
+        base_url="https://jeniya.net"
     )
 except Exception as e:
     st.error(f"客户端初始化失败: {e}")
